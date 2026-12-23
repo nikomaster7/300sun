@@ -571,6 +571,7 @@ body.booking-open .pdp-more, body.booking-open .sticky-cta { display: none !impo
 .cal-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding: 14px 0 18px; border-bottom: 1px solid var(--line); margin-bottom: 12px; font-size: 15px; }
 .cal-summary b { font-weight: 600; }
 .cal-summary button { margin-left: auto; background: none; border: 0; padding: 0; font: inherit; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.cal-tz { margin: 0 0 12px; font-size: 15px; font-weight: 600; }
 .pdp-cal .cal-frame.is-open { min-height: 640px; }
 
 /* below the fold: a few facts, the questions, the small print */

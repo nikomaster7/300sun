@@ -148,3 +148,8 @@ The Spanish/Italian online classes offer is off the home page (EN/ES): the note 
 - **Sun line back on the home page (2026-11-18, Nicolás):** under the headline, EN and ES: today's sunrise, sunset and hours of daylight in Valencia (calculated in the browser), plus the average high / low for the month (approximate AEMET normals, in `300sun.js`).
 - **Weather above the booking calendar (2026-11-18, Nicolás):** when someone opens the walk calendar, a strip shows the next 14 days in Valencia (high, low, sky, rain chance from 30%) and the usual temperatures for later dates. Cal.com runs in an iframe, so we can't read the day they pick; showing the next two weeks lets them choose with the weather in view. Data from Open-Meteo, only requested once the calendar opens, no cookies; added to the CSP (`connect-src`) and to the providers list on /legal (EN/ES).
 - **Visible link to Valencia this week on the home page (2026-11-18, Nicolás):** under the sun line, EN and ES ("Qué pasa en Valencia esta semana… (en inglés) →"). The footer link alone was too hard to find.
+
+## 2026-12-23: three fixes before looking for clients
+- **Calendar always in Valencia time.** Cal.com converted times to the visitor's zone, so an American saw walks at 3:00–8:00am. The embed now sends `cal.tz=Europe/Madrid` and the line "All times are Valencia time." shows above it (EN/ES).
+- **€30 deposit line back** under Book now on /walk/, /es/walk/ and /cruise/ (hidden on 2026-11-06 for a test).
+- **"Valencia this week" hidden** until the weekly run works: links removed from both home pages, /cruise/ and /cruise-port/, out of the sitemap, temporary redirect to /cruise-port/. The page and the digest tool are kept.

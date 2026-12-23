@@ -11,6 +11,8 @@ Accounts: Facebook Page "300sun", Instagram **@300sunvalencia**. Images in `bran
 - [ ] Before any paid ad: tell Claude, because the site needs a cookie banner and updated privacy pages the same day.
 
 ## Valencia this week (weekly digest, Telegram + 300sun.com/valencia-this-week)
+**Hidden since 2026-12-23** (it was stuck on 16–22 Nov): no links, out of the sitemap, and vercel.json redirects it to /cruise-port/. When the weekly run works, remove the two redirects and put the links back (see docs/site-decisions.md).
+
 Built 2026-11-18. It runs every Monday on its own once these are done:
 - [ ] You: create the Telegram channel (public, e.g. @valenciathisweek, name "Valencia this week · 300sun"), then the bot: in Telegram talk to @BotFather, `/newbot`, copy the token. Add the bot to the channel as an admin who can post.
 - [ ] You: get an Anthropic API key at console.anthropic.com (add $5–10 of credit).

@@ -66,6 +66,16 @@
   ],
   "redirects": [
     {
+      "source": "/valencia-this-week",
+      "destination": "/cruise-port/",
+      "permanent": false
+    },
+    {
+      "source": "/valencia-this-week/",
+      "destination": "/cruise-port/",
+      "permanent": false
+    },
+    {
       "source": "/english",
       "destination": "/ingles/",
       "permanent": true

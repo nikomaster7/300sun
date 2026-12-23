@@ -134,6 +134,8 @@
     Cal("init", "walk", { origin: "https://cal.com" });
     // Pass the ad's utm_* tags on to Cal.com so each booking shows where it came from
     var utm = location.search.match(/utm_[a-z]+=[^&]*/g) || [];
+    // Always Valencia time: otherwise Cal.com converts to the visitor's zone and a 9:00 walk reads 3:00am in New York
+    utm.push("cal.tz=Europe/Madrid");
     // Advisor bookings: tag them and write the agency in the notes
     if (ref) {
       var r = ref.toLowerCase();
